@@ -427,7 +427,7 @@ busyboxのように、アプリケーション一式をソフトウェア パッ
    SPDXのtag:value形式で作成するためのテキストファイルです。テキストエディタなどで編集できます。
 
 **【注意】対応するSPDXバージョンについて**  
-ここで提供しているテンプレートおよび本ガイドラインは、**SPDX 2.2 / 2.3** で定義されているSPDX Lite（SPDX 2.2 Appendix VIII / SPDX 2.3 Annex G）に基づいています。データモデルが異なる **SPDX 3.0（およびSPDX 3のLiteプロファイル）には対応していません**のでご注意ください。
+ここで提供しているテンプレートは、**SPDX 2.2 / 2.3** で定義されているSPDX Lite（SPDX 2.2 Appendix VIII / SPDX 2.3 Annex G）に基づいています。データモデルが異なる **SPDX 3.0（およびSPDX 3のLiteプロファイル）には対応していません**のでご注意ください。
 
 スプレッドシート形式のテンプレートに記載されている「SPDX Section no.」は、本ガイドラインで「corresponding SPDX v2.2 section no.」と記載されているSPDX v2.2仕様書上のsection番号に対応しています。
 
