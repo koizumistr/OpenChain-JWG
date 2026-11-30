@@ -420,21 +420,22 @@ busyboxのように、アプリケーション一式をソフトウェア パッ
 
 ### SPDX Lite記入テンプレート
 - [Microsoft Excel用テンプレート(.xltx)](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/template/SPDXLite-Template.xltx)
-   Microsoft Excelなどで手書き記入する場合に利用できます。
+   Microsoft Excelなどで手作業で作成する場合に利用できます。
 - [LibreOffice用テンプレート(.ots)](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/template/SPDXLite-Template.ots)
-   LibreOffice Calcなどで手書き記入する場合に利用できます。
-- [tag:value形式(.txt)](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/template/tag-value.txt)
+   LibreOffice Calcなどで手作業で作成する場合に利用できます。
+- [tag:value形式用テンプレート(.txt)](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/template/tag-value.txt)
    SPDXのtag:value形式で作成するためのテキストファイルです。テキストエディタなどで編集できます。
 
 スプレッドシート形式のテンプレートに記載されている「SPDX Section no.」は、本ガイドラインで「corresponding SPDX v2.2 section no.」と記載されているSPDX v2.2仕様書上のsection番号に対応しています。
 
 スプレッドシート形式のテンプレートには、入力先として以下の二つのシートが用意されています。
 - SPDX Liteファイル毎の情報を記載するシート（2章の L1.1〜L1.7 に相当）
-- 対象となるソフトウェアパッケージ毎のライセンス情報を記載するシート（2章の L2.1〜L3.4 に相当）
+- ライセンス情報を記載するシート（2章の L2.1〜L3.4 に相当）
 
 両方のシートへの記載が必要です。
 
-なお、SPDX Liteファイル毎の情報は、同じ組織で継続して使用する場合には概ね記載を変更する必要がないため、テンプレートでは別個のシートとして独立させています。
+なお、SPDX Liteファイル全体に関する情報と個々のソフトウェアパッケージに関する情報を区別するため、テンプレートでは別個のシートとして独立させています。[^template-sheet]
+[^template-sheet]: 以前は「SPDX Liteファイル毎の情報」は「ライセンス情報」と比べて更新頻度が低いとの考えから、「概ね、記載変更の必要がないため、別個のシートとして独立したテンプレートにしています。」と書いていました。ですが、例えば、パッケージ情報を追加するたびにCreatedも更新することになるので、更新頻度の差ではありません。ただし、L1とL2、L3で分けるのは概念として妥当と考えられますので、今でも当初の構造を維持しています。
 
 ### OSS単独の構成
 例)SPDX tools https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDX-tools-spdxlite.txt
