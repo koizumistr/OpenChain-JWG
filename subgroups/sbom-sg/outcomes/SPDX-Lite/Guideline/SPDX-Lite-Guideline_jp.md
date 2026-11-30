@@ -27,7 +27,7 @@ OSSが製品に組み込まれて販売されるまでには、OSSを入手し�
 
 上記課題を検討した上で、本文書は、必要十分で最低限のライセンス情報を定義することで、簡単で正確なライセンス情報の生成が誰にでも可能となることを目指しています。また、必要十分で最低限のライセンス情報をSPDX Liteとして定義し、SPDX仕様に提案しています[^spdxlite]。以下では、簡単にSPDXおよびSPDX Liteについて説明します。
 
-[^spdxlite]: この表現は現在では正確ではありませんが、歴史的経緯を尊重してこのままにしておきます。SPDX LiteはSPDX 2.2でSPDXの一部（Appendix VIII）として取り込まれました。(SPDX 2.3ではAnnex G)
+[^spdxlite]: この表現は現在では正確ではありませんが、歴史的経緯を尊重してこのままにしておきます。SPDX LiteはSPDX 2.2でSPDXの一部（Appendix VIII）として取り込まれました(SPDX 2.3ではAnnex G)。なお、本ガイドラインはSPDX 2.2/2.3を対象としており、SPDX 3.0以降には対応していません。
 
 #### SPDX
 
@@ -425,6 +425,9 @@ busyboxのように、アプリケーション一式をソフトウェア パッ
    LibreOffice Calcなどで手作業で作成する場合に利用できます。
 - [tag:value形式用テンプレート(.txt)](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/template/tag-value.txt)
    SPDXのtag:value形式で作成するためのテキストファイルです。テキストエディタなどで編集できます。
+
+**【注意】対応するSPDXバージョンについて**  
+ここで提供しているテンプレートおよび本ガイドラインは、**SPDX 2.2 / 2.3** で定義されているSPDX Lite（SPDX 2.2 Appendix VIII / SPDX 2.3 Annex G）に基づいています。データモデルが異なる **SPDX 3.0（およびSPDX 3のLiteプロファイル）には対応していません**のでご注意ください。
 
 スプレッドシート形式のテンプレートに記載されている「SPDX Section no.」は、本ガイドラインで「corresponding SPDX v2.2 section no.」と記載されているSPDX v2.2仕様書上のsection番号に対応しています。
 
