@@ -441,33 +441,33 @@ busyboxのように、アプリケーション一式をソフトウェア パッ
 [^template-sheet]: 以前は「SPDX Liteファイル毎の情報」は「ライセンス情報」と比べて更新頻度が低いとの考えから、「概ね、記載変更の必要がないため、別個のシートとして独立したテンプレートにしています。」と書いていました。ですが、例えば、パッケージ情報を追加するたびにCreatedも更新することになるので、更新頻度の差ではありません。ただし、L1とL2、L3で分けるのは概念として妥当と考えられますので、今でも当初の構造を維持しています。
 
 ### OSS単独の構成
-例)SPDX tools https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDX-tools-spdxlite.txt
+単一のOSSパッケージ（SPDX tools）を対象とした記載例です。
+- [SPDX tools の記載例（tag:value形式）](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDX-tools-spdxlite.txt)
 
 ### 受託開発の納品物でOSSを利用している構成
-受託開発の納品物で複数のOSSを利用している場合の記載例
-https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDX-Lite-sample.xlsx
+受託開発の納品物において、複数のOSSを組み合わせて利用している場合の記載例です。1つのファイル内に複数のパッケージ情報（Package Information）を並べて記載する形式のサンプルとなっています。
+- [受託開発の納品物向け記載例（スプレッドシート）](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDX-Lite-sample.xlsx)
 
 ### その他の記載例
-複数のOSSが含まれるパッケージなどの記載例を、以下に収納しています(* )。
-https://github.com/OpenChain-Project/OpenChain-JWG/tree/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample
+複数のOSSが含まれるパッケージなどの記載例を、以下に収納しています(\* )。
+- [その他の記載例一覧（GitHubディレクトリ）](https://github.com/OpenChain-Project/OpenChain-JWG/tree/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample)
+- [SPDX tools（Apache Log4jをライブラリとして利用している設定、tag:value形式）](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/SPDXtools-log4j-SPDXLite.txt)
 
-(* )これらの事例を収めたシートは、一部、議論途上もしくは古い仕様案で記載されたものがあります。準拠すべきフォーマットについては、最新版のテンプレートをご利用ください。
+(\* )これらの事例を収めたファイルやシートは、一部、議論途上もしくは古い仕様案で記載されたものがあります。準拠すべきフォーマットについては、最新版のテンプレートをご利用ください。
 
 ### 組込み製品でOSSを活用している構成
-例)Linux kernelソースコードの入手先が変わる一例
-(サプライチェーンを下っていくに従って、「入手先」を記載変更する事例）
+Linux kernelソースコードの入手先が変わる一例
+（サプライチェーンを下っていくに従って、「入手先」を記載変更する事例）[^nolink]
+[^nolink]: 対応する例が見当たらないですが、歴史的経緯を尊重してこのままにしておきます。
 
 ### サプライチェーンで受け渡す際の構成
-4社の受託開発の納品物で複数のOSSを利用している場合の記載例
-4社からそれぞれ納品されるOSS情報を1ファイルに纏め、
-サプライチェーン下流にOSS情報を受け渡す場合の例になります。
+4社の受託開発の納品物で複数のOSSを利用している場合の記載例です。
+4社からそれぞれ納品されるOSS情報を1ファイルに纏め、サプライチェーン下流にOSS情報を受け渡す場合の例になります。
+
 ![SupplyChain](./SupplyChain-en.png)
 
-4社のSPDX Liteファイル
-https://github.com/OpenChain-Project/OpenChain-JWG/tree/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/sample_in_supply_chain
-
-4社の納品物のOSS情報を1ファイルに纏めたファイル
-https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/sample_in_supply_chain/spdx_lite_sample_all.xlsx
+- [4社のSPDX Liteファイル](https://github.com/OpenChain-Project/OpenChain-JWG/tree/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/sample_in_supply_chain)
+- [4社の納品物のOSS情報を1ファイルに纏めたファイル](https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/outcomes/SPDX-Lite/sample/sample_in_supply_chain/spdx_lite_sample_all.xlsx)
 
 ## 補足: ソースコードに修正を加えて提供する場合
 入手したソースコードに修正（パッチ）を加えて配布・納品する場合、提供形態（「元コードとパッチを別々に提供」か「一体で提供」か）によって各タグの記載方法が異なります。
